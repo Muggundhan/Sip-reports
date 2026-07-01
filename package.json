@@ -1,0 +1,16 @@
+{
+  "name": "sip-reports-generator",
+  "version": "1.0.0",
+  "description": "Generate 8-week SIP weekly reports in Word format",
+  "main": "generate_reports.js",
+  "scripts": {
+    "start": "node generate_reports.js",
+    "generate": "node generate_reports.js"
+  },
+  "keywords": ["SIP", "internship", "reports", "docx"],
+  "author": "Muggundhan K.R",
+  "license": "MIT",
+  "dependencies": {
+    "docx": "^8.5.0"
+  }
+}
